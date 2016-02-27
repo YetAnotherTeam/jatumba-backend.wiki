@@ -4,13 +4,13 @@
 
 Точка для регистрации нового пользователя и получения для него access token 
 
-# POST:
+### POST:
 * username
 * first_name
 * last_name
 * password
 
-# Ответ:
+### Ответ:
 
 OK(200):
 
