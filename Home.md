@@ -29,6 +29,6 @@ OK(200):
 
 Такой пользователь уже зарегистрирован(400):
 
-`{`
-    `"error": "already registered"`
-`}`
+    `{`
+        `"error": "already registered"`
+    `}`
