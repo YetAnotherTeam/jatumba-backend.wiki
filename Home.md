@@ -1,8 +1,6 @@
-Welcome to the jatumba-backend wiki!
+Базовый url **/api**
 
-Базовый url /api
-
-Регистрация(/sign_up):
+## Регистрация(**/sign_up**):
 
 Точка для регистрации нового пользователя и получения для него access token 
 
