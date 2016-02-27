@@ -16,16 +16,16 @@ POST:
 
 OK(200):
 
-`{`
-    `"access_token": "03377553167d20a4o021",`
-    `"refresh_token": "eeb3c5a3316114640f75",`
-    `"user": {`
-        `"username": "SignUpUser27",`
-        `"first_name": "Sign",`
-        `"last_name": "Up",`
-        `"phone": "+79261234567"`
-    `}`
-`}`
+	`{`
+	    `"access_token": "03377553167d20a4o021",`
+	    `"refresh_token": "eeb3c5a3316114640f75",`
+	    `"user": {`
+	        `"username": "SignUpUser27",`
+	        `"first_name": "Sign",`
+	        `"last_name": "Up",`
+	        `"phone": "+79261234567"`
+	    `}`
+	`}`
 
 Такой пользователь уже зарегистрирован(400):
 
