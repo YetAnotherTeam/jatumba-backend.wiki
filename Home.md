@@ -14,18 +14,18 @@
 
 OK(200):
 
-	`{`
-	    `"access_token": "03377553167d20a4o021",`
-	    `"refresh_token": "eeb3c5a3316114640f75",`
-	    `"user": {`
-	        `"username": "Username",`
-	        `"first_name": "First",`
-	        `"last_name": "Last",`
-	        `"phone": "+79261234567"`,
-                `"vk_profile": "",`
-                `"fb_profile": "http://facebook.com/233760706964073"`
-	    `}`
-	`}`
+    `{`
+        `"access_token": "03377553167d20a4o021",`
+        `"refresh_token": "eeb3c5a3316114640f75",`
+        `"user": {`
+            `"username": "Username",`
+            `"first_name": "First",`
+            `"last_name": "Last",`
+            `"phone": "+79261234567"`,
+            `"vk_profile": "",`
+            `"fb_profile": "http://facebook.com/233760706964073"`
+        `}`
+    `}`
 
 Такое имя пользователя уже зарегистрировано(400):
 
@@ -42,19 +42,18 @@ OK(200):
 ### Ответ:
 
 OK(200):
-
-	`{`
-	    `"access_token": "03377553167d20a4o021",`
-	    `"refresh_token": "eeb3c5a3316114640f75",`
-	    `"user": {`
-	        `"username": "Username",`
-	        `"first_name": "First",`
-	        `"last_name": "Last",`
-	        `"phone": "+79261234567"`,
-                `"vk_profile": "",`
-                `"fb_profile": "http://facebook.com/233760706964073"`
-	    `}`
-	`}`
+    `{`
+        `"access_token": "03377553167d20a4o021",`
+        `"refresh_token": "eeb3c5a3316114640f75",`
+        `"user": {`
+            `"username": "Username",`
+            `"first_name": "First",`
+            `"last_name": "Last",`
+            `"phone": "+79261234567"`,
+            `"vk_profile": "",`
+            `"fb_profile": "http://facebook.com/233760706964073"`
+        `}`
+    `}`
 
 Такое имя пользователя уже зарегистрировано(400):
 
@@ -78,19 +77,18 @@ OK(200):
 
 OK(200):
 
-
-	`{`
-	    `"access_token": "03377553167d20a4o021",`
-	    `"refresh_token": "eeb3c5a3316114640f75",`
-	    `"user": {`
-	        `"username": "Username",`
-	        `"first_name": "First",`
-	        `"last_name": "Last",`
-	        `"phone": "+79261234567"`,
-                `"vk_profile": "",`
-                `"fb_profile": ""`
-	    `}`
-	`}`
+    `{`
+        `"access_token": "03377553167d20a4o021",`
+        `"refresh_token": "eeb3c5a3316114640f75",`
+        `"user": {`
+            `"username": "Username",`
+            `"first_name": "First",`
+            `"last_name": "Last",`
+            `"phone": "+79261234567"`,
+            `"vk_profile": "",`
+            `"fb_profile": "http://facebook.com/233760706964073"`
+        `}`
+    `}`
 
  Неверно введено имя пользователя или пароль(401):
 
