@@ -29,9 +29,9 @@ OK(200):
 
 Такое имя пользователя уже зарегистрировано(400):
 
-    `{`
-        `"error": "username already taken"`
-    `}`
+    {
+        "error": "username already taken"
+    }
 
 ## Регистрация/Вход через vk/fb (/sign_up/{vk/fb})
 
@@ -110,7 +110,7 @@ OK(200):
 
 OK(200):
 
-    "user": {
+    {
         "username": "Username",
         "first_name": "First",
         "last_name": "Last",
