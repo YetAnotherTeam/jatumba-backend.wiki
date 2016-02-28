@@ -101,15 +101,17 @@ OK(200):
 
 ## Профиль (/profile)
 
+### Только для авторизованных пользователей 
+
+ Для авторизации включить в header запроса пару token : \<access_token\>  (\<access_token\> выдаётся при авторизации)
+
 ### GET:
 /profile/\<username\> - где \<username\> - валидное имя пользователя
+
 
 OK(200):
 
 
-	`{`
-	    `"access_token": "03377553167d20a4o021",`
-	    `"refresh_token": "eeb3c5a3316114640f75",`
 	    `"user": {`
 	        `"username": "Username",`
 	        `"first_name": "First",`
@@ -118,7 +120,6 @@ OK(200):
                 `"vk_profile": "",`
                 `"fb_profile": ""`
 	    `}`
-	`}`
 
 Пользователь не найден(404):
 
