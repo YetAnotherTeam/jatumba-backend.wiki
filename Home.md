@@ -102,7 +102,7 @@ OK(200):
 ## Профиль (/profile)
 
 ### GET:
-/profile/<username> - где <username> - валидное имя пользователя
+/profile/\<username\> - где \<username\> - валидное имя пользователя
 
 OK(200):
 
