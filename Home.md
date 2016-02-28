@@ -33,7 +33,7 @@ OK(200):
         `"error": "username already taken"`
     `}`
 
-## Регистрация/Вход через vk/fb (sign_up/{vk/fb})
+## Регистрация/Вход через vk/fb (/sign_up/{vk/fb})
 
 ### POST:
 * token (access token социальной сети)
@@ -68,7 +68,7 @@ OK(200):
         `"error": "user not found, register new by including username in request"`
     `}`
 
-## Вход по имени пользователя и паролю
+## Вход по имени пользователя и паролю (/sign_in)
 
 ### POST:
 * username
@@ -96,4 +96,32 @@ OK(200):
 
     `{`
         `"error": "wrong username or password"`
+    `}`
+
+
+## Профиль (/profile)
+
+### GET:
+/profile/<username> - где <username> - валидное имя пользователя
+
+OK(200):
+
+
+	`{`
+	    `"access_token": "03377553167d20a4o021",`
+	    `"refresh_token": "eeb3c5a3316114640f75",`
+	    `"user": {`
+	        `"username": "Username",`
+	        `"first_name": "First",`
+	        `"last_name": "Last",`
+	        `"phone": "+79261234567"`,
+                `"vk_profile": "",`
+                `"fb_profile": ""`
+	    `}`
+	`}`
+
+Пользователь не найден(404):
+
+    `{`
+        `"error": "no such user"`
     `}`
