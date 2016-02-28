@@ -103,7 +103,7 @@ OK(200):
 
 ### Только для авторизованных пользователей 
 
- Для авторизации включить в header запроса пару token : \<access_token\>  (\<access_token\> выдаётся при авторизации)
+ Для авторизации включить в header запроса пару **token : \<access_token\> ** (\<access_token\> выдаётся при авторизации)
 
 ### GET:
 /profile/\<username\> - где \<username\> - валидное имя пользователя
@@ -111,15 +111,14 @@ OK(200):
 
 OK(200):
 
-
-	    `"user": {`
-	        `"username": "Username",`
-	        `"first_name": "First",`
-	        `"last_name": "Last",`
-	        `"phone": "+79261234567"`,
-                `"vk_profile": "",`
-                `"fb_profile": ""`
-	    `}`
+    `"user": {`
+        `"username": "Username",`
+        `"first_name": "First",`
+        `"last_name": "Last",`
+        `"phone": "+79261234567"`,
+        `"vk_profile": "",`
+        `"fb_profile": ""`
+    `}`
 
 Пользователь не найден(404):
 
