@@ -14,18 +14,18 @@
 
 OK(200):
 
-    `{`
-        `"access_token": "03377553167d20a4o021",`
-        `"refresh_token": "eeb3c5a3316114640f75",`
-        `"user": {`
-            `"username": "Username",`
-            `"first_name": "First",`
-            `"last_name": "Last",`
-            `"phone": "+79261234567"`,
-            `"vk_profile": "",`
-            `"fb_profile": "http://facebook.com/233760706964073"`
-        `}`
-    `}`
+    {
+        "access_token": "03377553167d20a4o021",
+        "refresh_token": "eeb3c5a3316114640f75",
+        "user": {
+            "username": "Username",
+            "first_name": "First",
+            "last_name": "Last",
+            "phone": "+79261234567",
+            "vk_profile": "",
+            "fb_profile": "http://facebook.com/233760706964073"
+        }
+    }
 
 Такое имя пользователя уже зарегистрировано(400):
 
@@ -42,30 +42,31 @@ OK(200):
 ### Ответ:
 
 OK(200):
-    `{`
-        `"access_token": "03377553167d20a4o021",`
-        `"refresh_token": "eeb3c5a3316114640f75",`
-        `"user": {`
-            `"username": "Username",`
-            `"first_name": "First",`
-            `"last_name": "Last",`
-            `"phone": "+79261234567"`,
-            `"vk_profile": "",`
-            `"fb_profile": "http://facebook.com/233760706964073"`
-        `}`
-    `}`
+
+        {
+        "access_token": "03377553167d20a4o021",
+        "refresh_token": "eeb3c5a3316114640f75",
+        "user": {
+            "username": "Username",
+            "first_name": "First",
+            "last_name": "Last",
+            "phone": "+79261234567",
+            "vk_profile": "",
+            "fb_profile": "http://facebook.com/233760706964073"
+        }
+    }
 
 Такое имя пользователя уже зарегистрировано(400):
 
-    `{`
-        `"error": "username already taken"`
-    `}`
+    {
+        "error": "username already taken"
+    }
 
 Не найден пользователь, соответствующий аккаунту в соц сети, но при этом не было предоставлено имя пользователя для регистрации(404):
 
-    `{`
-        `"error": "user not found, register new by including username in request"`
-    `}`
+    {
+        "error": "user not found, register new by including username in request"
+    }
 
 ## Вход по имени пользователя и паролю (/sign_in)
 
@@ -77,24 +78,24 @@ OK(200):
 
 OK(200):
 
-    `{`
-        `"access_token": "03377553167d20a4o021",`
-        `"refresh_token": "eeb3c5a3316114640f75",`
-        `"user": {`
-            `"username": "Username",`
-            `"first_name": "First",`
-            `"last_name": "Last",`
-            `"phone": "+79261234567"`,
-            `"vk_profile": "",`
-            `"fb_profile": "http://facebook.com/233760706964073"`
-        `}`
-    `}`
+    {
+        "access_token": "03377553167d20a4o021",
+        "refresh_token": "eeb3c5a3316114640f75",
+        "user": {
+            "username": "Username",
+            "first_name": "First",
+            "last_name": "Last",
+            "phone": "+79261234567",
+            "vk_profile": "",
+            "fb_profile": "http://facebook.com/233760706964073"
+        }
+    }
 
  Неверно введено имя пользователя или пароль(401):
 
-    `{`
-        `"error": "wrong username or password"`
-    `}`
+    {
+        "error": "wrong username or password"
+    }
 
 
 ## Профиль (/profile)
@@ -109,17 +110,17 @@ OK(200):
 
 OK(200):
 
-    `"user": {`
-        `"username": "Username",`
-        `"first_name": "First",`
-        `"last_name": "Last",`
-        `"phone": "+79261234567"`,
-        `"vk_profile": "",`
-        `"fb_profile": ""`
-    `}`
+    "user": {
+        "username": "Username",
+        "first_name": "First",
+        "last_name": "Last",
+        "phone": "+79261234567",
+        "vk_profile": "",
+        "fb_profile": ""
+    }
 
 Пользователь не найден(404):
 
-    `{`
-        `"error": "no such user"`
-    `}`
+    {
+        "error": "no such user"
+    }
