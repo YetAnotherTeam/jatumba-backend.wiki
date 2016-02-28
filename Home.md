@@ -43,7 +43,7 @@ OK(200):
 
 OK(200):
 
-        {
+    {
         "access_token": "03377553167d20a4o021",
         "refresh_token": "eeb3c5a3316114640f75",
         "user": {
